@@ -33,13 +33,7 @@ import {
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyB1krWri-46dOnTgFxBphqXKYkzegNHEJc",
-  authDomain: "mlsaislamabad.firebaseapp.com",
-  projectId: "mlsaislamabad",
-  storageBucket: "mlsaislamabad.firebasestorage.app",
-  messagingSenderId: "241242799868",
-  appId: "1:241242799868:web:06c32d5cbd1415d4b4a179",
-  measurementId: "G-GGKE3QCM38"
+  
 };
 
 // Initialize Firebase
